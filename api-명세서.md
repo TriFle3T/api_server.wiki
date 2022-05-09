@@ -1,18 +1,14 @@
-# auth 관련
+# auth 관련 -> Using third-party OAuth token ( google )
 
-## 로그인
-### /api/v1/sign-in <br>
-Post <br>
+# 유저 관련 ( token required )
+Authorization header : Bearer "Token"
+
+## 닉네임 변경
+### /api/v1/user/nickname
+Put <br>
 {<br>
-    "email" : "example@example.com",<br>
-    "password" : "password"<br>
+    "nickname" : "변경할 닉네임", <br>
+    "email" : "example@example.com"<br>
 }<br>
-## 회원가입
-### /api/v1/sign-up
-Post <br>
-{<br>
-    "nickname" : "nickname", <br>
-    "email" : "example@example.com",<br>
-    "password" : "password"<br>
-}<br>
+
 
